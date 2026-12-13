@@ -1,0 +1,33 @@
+# Flutter / Dart
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+pubspec.lock.bak
+
+# Firebase and secrets (regenerate with flutterfire configure)
+lib/firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+key.properties
+serviceAccount*.json
+.env
+firebase-debug.log
+firestore-debug.log
+
+# Node / Cloud Functions
+functions/node_modules/
+functions/*.log
+
+# Release artifacts (attach APK to a GitHub Release instead)
+*.apk
+*.aab
+
+# Local outputs
+evaluation_results.txt
+analyze_output.txt
+test_output.txt
