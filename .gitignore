@@ -31,3 +31,7 @@ functions/*.log
 evaluation_results.txt
 analyze_output.txt
 test_output.txt
+
+.idea/
+.metadata
+*.iml
